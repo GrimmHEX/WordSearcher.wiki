@@ -7,8 +7,8 @@
 # Технические требования
 Продукт должен запускаться на семействе ОС Windows:
 
-Windows XP (Windows NT 6.0)
-Windows 7 (Windows NT 6.1)
-Windows 8 (Windows NT 6.2)
-Windows 10
-на архитектурах x86, x86-64
+* Windows XP (Windows NT 6.0)
+* Windows 7 (Windows NT 6.1)
+* Windows 8 (Windows NT 6.2)
+* Windows 10
+* на архитектурах x86, x86-64
